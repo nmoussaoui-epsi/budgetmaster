@@ -1,0 +1,7 @@
+{
+  "name": "BudgetMaster",
+  "description": "Une application mobile de gestion de budget complète avec stockage local, suivi des dépenses/revenus, objectifs d'épargne et prévisions sur calendrier.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
